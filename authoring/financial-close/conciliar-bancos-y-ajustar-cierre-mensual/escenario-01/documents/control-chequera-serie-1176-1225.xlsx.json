@@ -1,0 +1,452 @@
+{
+ "sheets": [
+  {
+   "name": "Control de chequera",
+   "number_format": "#,##0",
+   "col_widths": [
+    12,
+    14,
+    44,
+    14,
+    12,
+    28
+   ],
+   "rows": [
+    [
+     "Cheque No.",
+     "Fecha de giro",
+     "Beneficiario",
+     "Valor",
+     "Comprobante",
+     "Estado al 2026-11-27"
+    ],
+    [
+     "1176",
+     "2026-08-03",
+     "Fletes Chicamocha S.A.S.",
+     2310000,
+     "CE-0802",
+     "Cobrado"
+    ],
+    [
+     "1177",
+     "2026-08-14",
+     "Anulado (error de diligenciamiento)",
+     null,
+     "",
+     "Anulado - original en archivo"
+    ],
+    [
+     "1178",
+     "2026-08-21",
+     "Mantenimientos Eléctricos Tibasosa S.A.S.",
+     4120000,
+     "CE-0815",
+     "Cobrado"
+    ],
+    [
+     "1179",
+     "2026-08-28",
+     "Caja menor - reembolso",
+     1450000,
+     "CE-0821",
+     "Cobrado"
+    ],
+    [
+     "1180",
+     "2026-09-04",
+     "Fletes Chicamocha S.A.S.",
+     2870000,
+     "CE-0833",
+     "Cobrado"
+    ],
+    [
+     "1181",
+     "2026-09-11",
+     "Tintas y Barnices Carare S.A.S.",
+     5640000,
+     "CE-0839",
+     "Cobrado"
+    ],
+    [
+     "1182",
+     "2026-09-18",
+     "Caja menor - reembolso",
+     1380000,
+     "CE-0846",
+     "Cobrado"
+    ],
+    [
+     "1183",
+     "2026-09-30",
+     "Mantenimientos Eléctricos Tibasosa S.A.S.",
+     3095000,
+     "CE-0858",
+     "Cobrado"
+    ],
+    [
+     "1184",
+     "2026-10-09",
+     "Caja menor - reembolso",
+     1490000,
+     "CE-0866",
+     "Cobrado"
+    ],
+    [
+     "1185",
+     "2026-10-16",
+     "Fletes Chicamocha S.A.S.",
+     2640000,
+     "CE-0874",
+     "Cobrado"
+    ],
+    [
+     "1186",
+     "2026-10-23",
+     "Anulado (enmendadura)",
+     null,
+     "",
+     "Anulado - original en archivo"
+    ],
+    [
+     "1187",
+     "2026-10-28",
+     "Tintas y Barnices Carare S.A.S.",
+     3250000,
+     "CE-0897",
+     "Cobrado"
+    ],
+    [
+     "1188",
+     "2026-11-06",
+     "Caja menor - reembolso",
+     1420000,
+     "CE-0906",
+     "Cobrado"
+    ],
+    [
+     "1189",
+     "2026-11-27",
+     "Mantenimientos Eléctricos Tibasosa S.A.S.",
+     6150000,
+     "CE-0921",
+     "Entregado al beneficiario"
+    ],
+    [
+     "1190",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1191",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1192",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1193",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1194",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1195",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1196",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1197",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1198",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1199",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1200",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1201",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1202",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1203",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1204",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1205",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1206",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1207",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1208",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1209",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1210",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1211",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1212",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1213",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1214",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1215",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1216",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1217",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1218",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1219",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1220",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1221",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1222",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1223",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1224",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ],
+    [
+     "1225",
+     "",
+     "",
+     null,
+     "",
+     "En blanco"
+    ]
+   ]
+  },
+  {
+   "name": "Datos",
+   "header": false,
+   "col_widths": [
+    30,
+    70
+   ],
+   "rows": [
+    [
+     "Chequera",
+     "Serie 1176 a 1225 - Banco Tunjuelo S.A. cta. cte. 230-000017-04"
+    ],
+    [
+     "Custodia",
+     "Tesorería (caja fuerte)"
+    ],
+    [
+     "Último arqueo de la chequera",
+     "2026-11-20 (tesorería)"
+    ],
+    [
+     "Elaboró",
+     "Fabio Andrés Lozano Cuervo (tesorería)"
+    ]
+   ]
+  }
+ ]
+}

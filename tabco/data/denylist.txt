@@ -1,0 +1,175 @@
+# Real organizations that must never appear as parties, counterparties, advisers
+# or signatories in TAB-CO documents. Public authorities (SIC, DIAN, Supersociedades,
+# Ministerio del Trabajo, courts) are allowed: they are the law, not parties.
+# Matching is case- and accent-insensitive and on word boundaries; between words, spaces,
+# hyphens, "/" and "&" / "y" / "and" count as the same separator (a dot or a comma only where
+# the entry has one: "Claro S.A.", "Banco AV. Villas"; and a comma before the entry's abbreviation:
+# "Protección, S.A."), "Banco" also matches the statement abbreviation "BCO" or "BCO.", and
+# "de"/"del" inside a name may be dropped ("BANCO BOGOTA"). Write an entry with the dots its name
+# takes: a dotted entry also matches the undotted form, never the reverse.
+# Names that are also ordinary Spanish words take a prefix (tabco/pii.py, _DENY_MODES):
+#   case:Name   only as written (capitals included) or in capitals ("Alegra", "ALEGRA"; not "me alegra")
+#   upper:NAME  only in capitals, as statements print it ("DEBITO AUTOMATICO CLARO"; not "claro que sí")
+# and, where useful, plain entries with the context that makes them unambiguous ("Claro Colombia").
+# Reviewers: extend this list whenever a near-collision with a real name is found
+# (see docs/protocolo-de-revision.es.md).
+#
+# Banks and financial groups
+Bancolombia
+Davivienda
+Banco de Bogotá
+Banco de Occidente
+BBVA Colombia
+Grupo Aval
+Grupo Sura
+Itaú Colombia
+Scotiabank Colpatria
+Banco Popular
+Banco AV. Villas
+case:AV. Villas
+case:A.V. Villas
+case:Av Villas
+case:Av. Villas
+AVVILLAS
+Banco Caja Social
+Banco Agrario
+Banco Falabella
+Banco GNB Sudameris
+Banco Pichincha
+Bancoomeva
+Banco Serfinanza
+Lulo Bank
+BBVA
+Colpatria
+Itaú
+GNB Sudameris
+Banco Santander
+Citibank
+Nequi
+Daviplata
+Bcolombia
+Scotiabank
+Banco GNB
+RappiPay
+Bancamía
+Banco Finandina
+Finandina
+Coltefinanciera
+Banco Mundo Mujer
+Coopcentral
+Credicorp Capital
+Fiducolombia
+Nubank
+Movii
+Powwi
+# Payment networks and cash-payment chains
+Credibanco
+Redeban
+Efecty
+ACH Colombia
+# Social security, payroll contributions and insurers (EPS, ARL, AFP, cajas de compensación)
+Sura
+Colsubsidio
+Cafam
+upper:COMPENSAR
+Caja Compensar
+EPS Compensar
+Compensar EPS
+case:Porvenir
+upper:PROTECCION
+AFP Protección
+Protección S.A.
+Pensiones Protección
+Cesantías Protección
+Colfondos
+Skandia
+Coomeva
+Seguros Bolívar
+Allianz
+case:Suramericana
+Mapfre
+case:Liberty
+upper:POSITIVA
+ARL Positiva
+Positiva Compañía de Seguros
+Positiva S.A.
+case:Colmena
+case:Previsora
+# Utilities and telecoms
+EPM
+ETB
+Movistar
+Comcel
+Tigo
+upper:CLARO
+Claro Colombia
+case:Claro S.A.
+WOM
+case:Enel
+Codensa
+Vanti
+Celsia
+Air-e
+Afinia
+# Large corporates
+Ecopetrol
+Grupo Argos
+Cementos Argos
+Grupo Nutresa
+Avianca
+Rappi
+Almacenes Éxito
+Grupo Éxito
+Cencosud
+Terpel
+Tecnoglass
+Postobón
+Bavaria
+Empresas Públicas de Medellín
+Servientrega
+Coordinadora Mercantil
+Interrapidísimo
+# Law firms
+Brigard Urrutia
+Philippi Prietocarrizosa
+Gómez-Pinzón
+Posse Herrera Ruiz
+Lloreda Camacho
+Baker McKenzie
+Holland & Knight
+DLA Piper
+Cuatrecasas
+Garrigues
+Dentons
+# Audit and accounting firms
+Deloitte
+PwC
+PricewaterhouseCoopers
+Price Waterhouse
+EY
+Ernst & Young
+KPMG
+BDO
+Crowe
+Grant Thornton
+Baker Tilly
+RSM
+Forvis Mazars
+Mazars
+Moore Colombia
+Moore Assurance
+Amézquita & Cía
+# Accounting software and ERP vendors
+Siigo
+World Office
+case:Alegra
+Siesa
+Helisa
+ContaPyme
+Loggro
+SAP Business One
+SAP S/4HANA
+Microsoft Dynamics
+SAP
+QuickBooks
+Odoo

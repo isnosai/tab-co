@@ -1,0 +1,110 @@
+{
+ "sheets": [
+  {
+   "name": "Facturas con saldo",
+   "number_format": "#,##0",
+   "col_widths": [
+    40,
+    15,
+    11,
+    12,
+    12,
+    16,
+    16,
+    40
+   ],
+   "rows": [
+    [
+     "Cliente",
+     "NIT",
+     "Factura",
+     "Fecha factura",
+     "Vence",
+     "Valor factura",
+     "Saldo",
+     "Observación"
+    ],
+    [
+     "Distribuidora Hortícola La Calera S.A.S.",
+     "900.000.613-1",
+     "FV-2224",
+     "2026-11-19",
+     "2026-12-19",
+     11840000,
+     11840000,
+     ""
+    ],
+    [
+     "Exportadora Floral Facatativá S.A.S.",
+     "900.000.874-5",
+     "FV-2219",
+     "2026-11-12",
+     "2026-12-12",
+     27115000,
+     27115000,
+     ""
+    ],
+    [
+     "Panificadora Duitama S.A.S.",
+     "900.000.127-1",
+     "FV-2201",
+     "2026-10-21",
+     "2026-11-20",
+     5600000,
+     -5600000,
+     ""
+    ],
+    [
+     "Panificadora Duitama S.A.S.",
+     "900.000.127-1",
+     "FV-2222",
+     "2026-11-17",
+     "2026-12-17",
+     6310000,
+     6310000,
+     ""
+    ],
+    [
+     "Conservas Tota S.A.S.",
+     "900.000.319-9",
+     "FV-2229",
+     "2026-11-24",
+     "2026-12-24",
+     20402500,
+     20402500,
+     ""
+    ],
+    [
+     "Empacadora de Hierbas Aromáticas Choachí S.A.S.",
+     "900.000.388-7",
+     "FV-2209",
+     "2026-10-30",
+     "2026-11-29",
+     15013040,
+     15013040,
+     "Vencida"
+    ],
+    [
+     "Empacadora de Hierbas Aromáticas Choachí S.A.S.",
+     "900.000.388-7",
+     "FV-2228",
+     "2026-11-20",
+     "2026-12-20",
+     8426300,
+     8426300,
+     ""
+    ],
+    [
+     "Total cartera",
+     "",
+     "",
+     "",
+     "",
+     null,
+     83506840,
+     ""
+    ]
+   ]
+  }
+ ]
+}

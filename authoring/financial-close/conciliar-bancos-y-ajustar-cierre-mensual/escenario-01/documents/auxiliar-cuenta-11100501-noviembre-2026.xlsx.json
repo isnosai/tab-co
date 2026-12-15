@@ -1,0 +1,399 @@
+{
+ "sheets": [
+  {
+   "name": "Auxiliar 11100501",
+   "number_format": "#,##0",
+   "col_widths": [
+    12,
+    11,
+    40,
+    15,
+    52,
+    15,
+    15,
+    17,
+    10
+   ],
+   "rows": [
+    [
+     "Fecha",
+     "Comprobante",
+     "Tercero",
+     "NIT",
+     "Detalle",
+     "Débito",
+     "Crédito",
+     "Saldo",
+     "Usuario"
+    ],
+    [
+     "2026-10-31",
+     "",
+     "",
+     "",
+     "SALDO INICIAL",
+     null,
+     null,
+     194742350,
+     ""
+    ],
+    [
+     "2026-11-03",
+     "RC-0442",
+     "Distribuidora Hortícola La Calera S.A.S.",
+     "900.000.613-1",
+     "Recaudo FV-2187 por transferencia",
+     23560000,
+     null,
+     218302350,
+     "ypinzon"
+    ],
+    [
+     "2026-11-05",
+     "CE-0905",
+     "Papeles Reciclados del Magdalena S.A.S.",
+     "900.000.452-0",
+     "Pago FV PRM-5530 por transferencia",
+     null,
+     27300000,
+     191002350,
+     "flozano"
+    ],
+    [
+     "2026-11-06",
+     "RC-0445",
+     "Lácteos Ubaté Norte S.A.S.",
+     "900.000.248-4",
+     "Recaudo FV-2179 y FV-2190",
+     15870000,
+     null,
+     206872350,
+     "ypinzon"
+    ],
+    [
+     "2026-11-06",
+     "CE-0906",
+     "Caja menor",
+     "",
+     "Reembolso de caja menor con cheque No. 1188",
+     null,
+     1420000,
+     205452350,
+     "flozano"
+    ],
+    [
+     "2026-11-10",
+     "RC-0448",
+     "Comercializadora Cafetera Alto de Ventanas S.A.S.",
+     "900.000.705-9",
+     "Recaudo FV-2196 por transferencia",
+     4250000,
+     null,
+     209702350,
+     "ypinzon"
+    ],
+    [
+     "2026-11-10",
+     "CE-0907",
+     "Almidones y Gomas del Sumapaz S.A.S.",
+     "900.000.893-5",
+     "Pago FV AGS-2210 por transferencia",
+     null,
+     6384000,
+     203318350,
+     "flozano"
+    ],
+    [
+     "2026-11-11",
+     "RC-0449",
+     "Frigorífico Río Frío de Tabio S.A.S.",
+     "900.000.536-0",
+     "Recaudo FV-2193 por transferencia",
+     9318400,
+     null,
+     212636750,
+     "ypinzon"
+    ],
+    [
+     "2026-11-12",
+     "RC-0451",
+     "Exportadora Floral Facatativá S.A.S.",
+     "900.000.874-5",
+     "Recaudo FV-2195",
+     31240000,
+     null,
+     243876750,
+     "ypinzon"
+    ],
+    [
+     "2026-11-12",
+     "CE-0908",
+     "Fletes Chicamocha S.A.S.",
+     "900.000.617-9",
+     "Pago FV FCH-0917 por transferencia",
+     null,
+     3115000,
+     240761750,
+     "flozano"
+    ],
+    [
+     "2026-11-13",
+     "CE-0909",
+     "Nómina por pagar",
+     "",
+     "Nómina 1a quincena nov. - personal administrativo",
+     null,
+     14200000,
+     226561750,
+     "flozano"
+    ],
+    [
+     "2026-11-13",
+     "CE-0909",
+     "Nómina por pagar",
+     "",
+     "Nómina 1a quincena nov. - personal de planta",
+     null,
+     22850000,
+     203711750,
+     "flozano"
+    ],
+    [
+     "2026-11-13",
+     "CE-0909",
+     "Nómina por pagar",
+     "",
+     "Nómina 1a quincena nov. - fuerza de ventas",
+     null,
+     6430000,
+     197281750,
+     "flozano"
+    ],
+    [
+     "2026-11-13",
+     "CE-0912",
+     "Adhesivos Industriales Zipaquirá S.A.S.",
+     "900.000.664-5",
+     "Pago FV AIZ-7781 por transferencia",
+     null,
+     4385000,
+     192896750,
+     "flozano"
+    ],
+    [
+     "2026-11-17",
+     "RC-0457",
+     "Panificadora Duitama S.A.S.",
+     "900.000.127-1",
+     "Recaudo FV-2201 por transferencia",
+     5600000,
+     null,
+     198496750,
+     "ypinzon"
+    ],
+    [
+     "2026-11-18",
+     "CE-0915",
+     "Plásticos Técnicos del Opón S.A.S.",
+     "900.000.955-3",
+     "Pago FV PTO-1290 por transferencia",
+     null,
+     8900000,
+     189596750,
+     "flozano"
+    ],
+    [
+     "2026-11-18",
+     "RC-0457",
+     "Panificadora Duitama S.A.S.",
+     "900.000.127-1",
+     "Recaudo FV-2201 - abono ACH del 17-nov",
+     5600000,
+     null,
+     195196750,
+     "ypinzon"
+    ],
+    [
+     "2026-11-19",
+     "RC-0459",
+     "Distribuidora Hortícola La Calera S.A.S.",
+     "900.000.613-1",
+     "Recaudo FV-2203 por transferencia",
+     12775000,
+     null,
+     207971750,
+     "ypinzon"
+    ],
+    [
+     "2026-11-19",
+     "CE-0916",
+     "Tintas y Barnices Carare S.A.S.",
+     "900.000.334-1",
+     "Pago FV TBC-3345 por transferencia",
+     null,
+     5870000,
+     202101750,
+     "flozano"
+    ],
+    [
+     "2026-11-20",
+     "CE-0918",
+     "DIAN",
+     "",
+     "Pago retención en la fuente octubre 2026 (PSE)",
+     null,
+     6742000,
+     195359750,
+     "flozano"
+    ],
+    [
+     "2026-11-24",
+     "RC-0463",
+     "Conservas Tota S.A.S.",
+     "900.000.319-9",
+     "Recaudo FV-2206",
+     18925000,
+     null,
+     214284750,
+     "ypinzon"
+    ],
+    [
+     "2026-11-24",
+     "CE-0919",
+     "Transportes Carga Liviana Cáqueza S.A.S.",
+     "900.000.572-6",
+     "Pago FV TCL-0582 por transferencia",
+     null,
+     2460000,
+     211824750,
+     "flozano"
+    ],
+    [
+     "2026-11-25",
+     "RC-0465",
+     "Comercializadora Cafetera Alto de Ventanas S.A.S.",
+     "900.000.705-9",
+     "Recaudo FV-2212 por transferencia",
+     4250000,
+     null,
+     216074750,
+     "ypinzon"
+    ],
+    [
+     "2026-11-26",
+     "RC-0467",
+     "Pulpas y Concentrados Guasca S.A.S.",
+     "900.000.281-8",
+     "Recaudo FV-2199 y FV-2205",
+     11830000,
+     null,
+     227904750,
+     "ypinzon"
+    ],
+    [
+     "2026-11-26",
+     "CE-0920",
+     "Papeles Reciclados del Magdalena S.A.S.",
+     "900.000.452-0",
+     "Pago FV PRM-5561 por transferencia",
+     null,
+     18950000,
+     208954750,
+     "flozano"
+    ],
+    [
+     "2026-11-27",
+     "RC-0469",
+     "Agroexportadora Laguna de Fúquene S.A.S.",
+     "900.000.149-3",
+     "Recaudo FV-2208 por transferencia",
+     16402900,
+     null,
+     225357650,
+     "ypinzon"
+    ],
+    [
+     "2026-11-27",
+     "CE-0921",
+     "Mantenimientos Eléctricos Tibasosa S.A.S.",
+     "900.000.203-3",
+     "Pago FV MET-0418 con cheque No. 1189",
+     null,
+     6150000,
+     219207650,
+     "flozano"
+    ],
+    [
+     "2026-11-27",
+     "CE-0923",
+     "Seguros Cerro Guadalupe S.A.",
+     "900.000.462-4",
+     "Póliza PYME noviembre (débito automático)",
+     null,
+     1284500,
+     217923150,
+     "flozano"
+    ],
+    [
+     "2026-11-30",
+     "CE-0925",
+     "Nómina por pagar",
+     "",
+     "Nómina 2a quincena noviembre",
+     null,
+     43915000,
+     174008150,
+     "flozano"
+    ],
+    [
+     "2026-11-30",
+     "RC-0471",
+     "Lácteos Ubaté Norte S.A.S.",
+     "900.000.248-4",
+     "Recaudo FV-2214 con cheque consignado en Of. Chapinero",
+     9780000,
+     null,
+     183788150,
+     "ypinzon"
+    ],
+    [
+     "2026-11-30",
+     "",
+     "",
+     "",
+     "TOTALES Y SALDO FINAL",
+     169401300,
+     180355500,
+     183788150,
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "Parámetros",
+   "header": false,
+   "col_widths": [
+    26,
+    70
+   ],
+   "rows": [
+    [
+     "Empresa",
+     "Cartones Quebradablanca S.A.S. - NIT 900.000.738-1"
+    ],
+    [
+     "Cuenta",
+     "11100501 Bancos nacionales - Banco Tunjuelo S.A. cta. cte. 230-000017-04"
+    ],
+    [
+     "Período",
+     "2026-11-01 a 2026-11-30 (período abierto, sin ajustes de cierre)"
+    ],
+    [
+     "Generado",
+     "2026-12-01 08:12 por cospina"
+    ]
+   ]
+  }
+ ]
+}

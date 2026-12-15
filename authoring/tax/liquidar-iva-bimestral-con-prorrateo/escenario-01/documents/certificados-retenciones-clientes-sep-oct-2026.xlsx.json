@@ -1,0 +1,60 @@
+{
+ "sheets": [
+  {
+   "name": "Certificados",
+   "number_format": "#,##0",
+   "col_widths": [
+    44,
+    18,
+    14,
+    40,
+    16,
+    16,
+    16,
+    30
+   ],
+   "rows": [
+    [
+     "Agente retenedor",
+     "NIT",
+     "Período",
+     "Concepto",
+     "Base",
+     "IVA facturado",
+     "Valor retenido",
+     "Observación"
+    ],
+    [
+     "Supermercados Los Almendros del Quindío S.A.S.",
+     "NIT 900.000.317-4",
+     "Sep-oct 2026",
+     "Retención en la fuente a título de renta - arrendamiento de inmuebles",
+     77000000,
+     null,
+     2695000,
+     "Gran contribuyente"
+    ],
+    [
+     "Supermercados Los Almendros del Quindío S.A.S.",
+     "NIT 900.000.317-4",
+     "Sep-oct 2026",
+     "Retención de IVA",
+     77000000,
+     14630000,
+     2194500,
+     "Gran contribuyente"
+    ],
+    [
+     "Ferretería El Roble Cafetero S.A.S.",
+     "NIT 900.000.703-4",
+     "Sep-oct 2026",
+     "Retención en la fuente a título de renta - arrendamiento de inmuebles",
+     19800000,
+     null,
+     693000,
+     ""
+    ]
+   ]
+  }
+ ]
+}

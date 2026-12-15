@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, develop, "release/**", "hotfix/**"]
+
+jobs:
+  validate:
+    # ubuntu-24.04 ships pandoc 3.1.3, the version used to build the committed
+    # documents. Changing it changes document bytes (see CHANGELOG: dataset).
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+      - name: Install pandoc (pinned via the runner image)
+        run: sudo apt-get update && sudo apt-get install -y pandoc && pandoc --version | head -1
+      - name: Install
+        run: uv sync --locked --extra dev
+      - name: Documents match their authoring sources
+        run: uv run tabco-build-docs --check
+      - name: Validate tasks
+        run: uv run tabco-validate
+      - name: Validate tasks marked 'validated' with warnings as errors
+        run: uv run python scripts/strict_validated.py
+      - name: Tests
+        run: uv run pytest -q
+
+  lab-core-compat:
+    # The compatibility contract: Harvey's own lab-core accepts every task.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+      - name: Install with lab-core
+        run: uv sync --locked --extra run --extra dev
+      - name: lab-core validates every task
+        run: LAB_ROOT=$PWD uv run python scripts/check_lab_core_compat.py
+      - name: Validate tasks with pdfplumber installed (the dev job cannot scan .pdf documents)
+        run: uv run tabco-validate
+      - name: Grading patches work on the pinned lab-core (skipped in the dev job)
+        run: uv run pytest -q tests/test_grade_patch.py
+      - name: Render check shows exactly the patched grader's text
+        run: uv run pytest -q tests/test_render_check.py
+      - name: PDF documents are scanned for the canary (needs pdfplumber)
+        run: uv run pytest -q tests/test_validator_r2.py -k pdf

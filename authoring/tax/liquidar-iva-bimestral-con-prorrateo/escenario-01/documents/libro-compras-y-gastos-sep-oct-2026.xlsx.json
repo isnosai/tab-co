@@ -1,0 +1,249 @@
+{
+ "sheets": [
+  {
+   "name": "Compras y gastos",
+   "number_format": "#,##0",
+   "col_widths": [
+    12,
+    11,
+    12,
+    40,
+    18,
+    62,
+    26,
+    38,
+    15,
+    16,
+    40
+   ],
+   "rows": [
+    [
+     "Fecha registro",
+     "Factura",
+     "Fecha factura",
+     "Proveedor",
+     "NIT",
+     "Concepto",
+     "Centro de costo",
+     "Cuenta del costo, gasto o activo",
+     "Base",
+     "IVA (registrado en 24080201)",
+     "Observaciones"
+    ],
+    [
+     "2026-09-04",
+     "AEC-4410",
+     "2026-09-04",
+     "Ascensores del Eje Cafetero S.A.S.",
+     "NIT 900.000.168-3",
+     "Mantenimiento de ascensores - septiembre",
+     "Torre Empresarial Navarco",
+     "51451501 Mantenimiento de ascensores",
+     3400000,
+     646000,
+     "Pagada 2026-09-30 (CE-1152)"
+    ],
+    [
+     "2026-09-04",
+     "AEC-4411",
+     "2026-09-04",
+     "Ascensores del Eje Cafetero S.A.S.",
+     "NIT 900.000.168-3",
+     "Mantenimiento de ascensor - septiembre",
+     "Edificio Arrayanes",
+     "51451501 Mantenimiento de ascensores",
+     1900000,
+     361000,
+     "Pagada 2026-09-30 (CE-1152)"
+    ],
+    [
+     "2026-09-08",
+     "PCI-0779",
+     "2026-08-27",
+     "Protección Contra Incendios Calarcá S.A.S.",
+     "NIT 900.000.390-2",
+     "Mantenimiento de la red contra incendios - agosto",
+     "Torre Empresarial Navarco",
+     "51451001 Mantenimiento",
+     4100000,
+     779000,
+     "Recibida el 2026-09-08. Pagada 2026-09-30 (CE-1153)"
+    ],
+    [
+     "2026-09-15",
+     "CIQ-0233",
+     "2026-09-15",
+     "Corredores Inmobiliarios Quimbaya S.A.S.",
+     "NIT 900.000.642-3",
+     "Comisión de corretaje - arrendatarios de los apartamentos 302 y 502",
+     "Común",
+     "52352501 Comisiones",
+     2400000,
+     456000,
+     "Pagada 2026-09-30 (CE-1154)"
+    ],
+    [
+     "2026-09-24",
+     "RAC-0412",
+     "2026-09-24",
+     "Revisores y Auditores Cafeteros S.A.S.",
+     "NIT 900.000.577-2",
+     "Honorarios de revisoría fiscal septiembre-octubre",
+     "Común",
+     "51101001 Honorarios",
+     4800000,
+     912000,
+     "Pagada 2026-10-15 (CE-1166)"
+    ],
+    [
+     "2026-09-25",
+     "RFG-11027",
+     "2026-09-25",
+     "Restaurante Fogón de Génova S.A.S.",
+     "NIT 900.000.113-9",
+     "Almuerzo con el gerente de Supermercados Los Almendros (renovación del contrato del local 101)",
+     "Torre Empresarial Navarco",
+     "51952001 Gastos de representación",
+     1250000,
+     100000,
+     "Pagada con tarjeta de crédito empresarial"
+    ],
+    [
+     "2026-10-02",
+     "AEC-4498",
+     "2026-10-02",
+     "Ascensores del Eje Cafetero S.A.S.",
+     "NIT 900.000.168-3",
+     "Mantenimiento de ascensores - octubre",
+     "Torre Empresarial Navarco",
+     "51451501 Mantenimiento de ascensores",
+     3400000,
+     646000,
+     "Pagada 2026-10-30 (CE-1186)"
+    ],
+    [
+     "2026-10-02",
+     "AEC-4499",
+     "2026-10-02",
+     "Ascensores del Eje Cafetero S.A.S.",
+     "NIT 900.000.168-3",
+     "Mantenimiento de ascensor - octubre",
+     "Edificio Arrayanes",
+     "51451501 Mantenimiento de ascensores",
+     1900000,
+     361000,
+     "Pagada 2026-10-30 (CE-1186)"
+    ],
+    [
+     "2026-10-05",
+     "CPB-0731",
+     "2026-10-03",
+     "Control de Plagas Barbas S.A.S.",
+     "NIT 900.000.449-8",
+     "Fumigación general de los dos inmuebles",
+     "Común",
+     "51451001 Mantenimiento",
+     2900000,
+     551000,
+     "Pagada 2026-10-30 (CE-1187)"
+    ],
+    [
+     "2026-10-09",
+     "AAF-0198",
+     "2026-10-09",
+     "Abogados Asociados Filandia S.A.S.",
+     "NIT 900.000.924-5",
+     "Asesoría jurídica mensual en cobro de cartera de arrendamientos - septiembre y octubre",
+     "Común",
+     "51102501 Honorarios - asesoría jurídica",
+     3600000,
+     684000,
+     "Pagada 2026-10-30 (CE-1188)"
+    ],
+    [
+     "2026-10-14",
+     "CIQ-0261",
+     "2026-10-14",
+     "Corredores Inmobiliarios Quimbaya S.A.S.",
+     "NIT 900.000.642-3",
+     "Comisión de corretaje - nuevo arrendatario del local 108",
+     "Torre Empresarial Navarco",
+     "52352501 Comisiones",
+     8700000,
+     1653000,
+     "Pagada 2026-10-30 (CE-1189)"
+    ],
+    [
+     "2026-10-16",
+     "PIE-3307",
+     "2026-10-16",
+     "Portal Inmobiliario Eje Digital S.A.S.",
+     "NIT 900.000.258-8",
+     "Suscripción al portal inmobiliario para la publicación de locales y apartamentos - septiembre y octubre",
+     "Común",
+     "52352001 Publicidad",
+     1500000,
+     285000,
+     "Pagada con tarjeta de crédito empresarial"
+    ],
+    [
+     "2026-10-20",
+     "ERP-0092",
+     "2026-10-20",
+     "Energía de Respaldo Pijao S.A.S.",
+     "NIT 900.000.786-5",
+     "Planta eléctrica diésel de 150 kVA con transferencia automática, instalada",
+     "Torre Empresarial Navarco",
+     "15201001 Maquinaria y equipo",
+     74000000,
+     14060000,
+     "Pagada 2026-10-22 (CE-1181)"
+    ],
+    [
+     "2026-10-26",
+     "HMC-55813",
+     "2026-10-24",
+     "Hotel Murallas del Caribe S.A.S.",
+     "NIT 900.000.861-1",
+     "Alojamiento en Cartagena - gerencia general",
+     "Común",
+     "51551001 Gastos de viaje",
+     5400000,
+     1026000,
+     "Pagada con tarjeta de crédito empresarial"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Totales",
+     "",
+     "",
+     "",
+     "",
+     119250000,
+     22520000,
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "Notas",
+   "header": false,
+   "col_widths": [
+    110
+   ],
+   "rows": [
+    [
+     "Reporte generado el 2026-11-03 del registro de Andrés Gutiérrez Mejía (auxiliar contable). Fecha registro = fecha de contabilización. Todo el valor de la columna IVA quedó contabilizado en la cuenta 24080201 (IVA descontable)."
+    ],
+    [
+     "Centro de costo: el que asignó el auxiliar al registrar la factura."
+    ],
+    [
+     "No incluye servicios públicos ni nómina."
+    ]
+   ]
+  }
+ ]
+}

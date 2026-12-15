@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/isnosai/tab-co/schemas/reviewers.schema.json",
+  "title": "TAB-CO reviewer registry (reviewers.json)",
+  "description": "People whose reviews may count towards 'validated' (docs/protocolo-de-revision.es.md §5). One entry per handle and role. person_id is an opaque identifier kept by the maintainer: 'p-' and exactly 16 lowercase hexadecimal characters (for example the first 16 of a salted SHA-256 of the tarjeta profesional), never the number itself; 16 characters are longer than any cédula, NIT or tarjeta profesional number. An id of 16 decimal digits is refused, because it can be a cédula padded with zeros (p-0000000079123456); a salted hash gives one about once in 1,850 ids (0.625^16), so take the next 16 characters or change the salt. The length bounds keep the pattern exact under any regex engine (Python's '$', which the jsonschema library uses, also matches before a final newline). Two handles with the same person_id are one person and count once. note is public: tabco-validate rejects one that contains an e-mail address, a phone, a number after an identifier keyword (C.C., T.P., NIT, cédula, …), a tarjeta profesional number such as 123456-T, or a cédula-shaped number: six or more digits undotted, or in thousands groups (79.123.456, 123.456), unless it is an amount after COP or $. Dates such as 14.12.2026 and article numbers such as 1.2.1.27.4 are not cédula-shaped.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["handle", "role", "person_id"],
+    "additionalProperties": false,
+    "properties": {
+      "handle": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+      "role": {"enum": ["accountant", "tax_lawyer"]},
+      "person_id": {"type": "string", "pattern": "^p-[0-9a-f]{16}$", "not": {"pattern": "^p-[0-9]{16}$"},
+                    "minLength": 18, "maxLength": 18},
+      "note": {"type": "string"}
+    }
+  }
+}

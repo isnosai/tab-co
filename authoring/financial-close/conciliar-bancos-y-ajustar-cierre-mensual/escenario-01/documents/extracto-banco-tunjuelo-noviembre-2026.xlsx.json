@@ -1,0 +1,524 @@
+{
+ "sheets": [
+  {
+   "name": "Extracto",
+   "number_format": "#,##0",
+   "col_widths": [
+    12,
+    56,
+    30,
+    16,
+    16,
+    18
+   ],
+   "rows": [
+    [
+     "Fecha",
+     "Descripción",
+     "Referencia",
+     "Débitos",
+     "Créditos",
+     "Saldo"
+    ],
+    [
+     "2026-10-31",
+     "SALDO ANTERIOR",
+     "",
+     null,
+     null,
+     187462350
+    ],
+    [
+     "2026-11-03",
+     "CONSIGNACION CHEQUE OF. CHAPINERO",
+     "CONSIG 0031876",
+     null,
+     12400000,
+     199862350
+    ],
+    [
+     "2026-11-03",
+     "ABONO ACH DISTRIBUIDORA HORTICOLA LA CALERA SAS",
+     "NIT 900000613",
+     null,
+     23560000,
+     223422350
+    ],
+    [
+     "2026-11-04",
+     "CHEQUE PAGADO CAMARA No. 1187",
+     "CH 1187",
+     3250000,
+     null,
+     220172350
+    ],
+    [
+     "2026-11-04",
+     "GMF 4 X 1000",
+     "CH 1187",
+     13000,
+     null,
+     220159350
+    ],
+    [
+     "2026-11-05",
+     "TRANSF ACH PAPELES RECICLADOS DEL MAGDALENA SAS",
+     "PAGO PROV",
+     27300000,
+     null,
+     192859350
+    ],
+    [
+     "2026-11-05",
+     "GMF 4 X 1000",
+     "PAGO PROV",
+     109200,
+     null,
+     192750150
+    ],
+    [
+     "2026-11-06",
+     "ABONO ACH LACTEOS UBATE NORTE SAS",
+     "NIT 900000248",
+     null,
+     15870000,
+     208620150
+    ],
+    [
+     "2026-11-09",
+     "CHEQUE PAGADO VENTANILLA No. 1188 - OF. CHAPINERO",
+     "CH 1188",
+     1420000,
+     null,
+     207200150
+    ],
+    [
+     "2026-11-09",
+     "GMF 4 X 1000",
+     "CH 1188",
+     5680,
+     null,
+     207194470
+    ],
+    [
+     "2026-11-10",
+     "ABONO ACH COMERCIALIZADORA CAFETERA ALTO DE VENTANAS SAS",
+     "NIT 900000705",
+     null,
+     4250000,
+     211444470
+    ],
+    [
+     "2026-11-10",
+     "TRANSF ACH ALMIDONES Y GOMAS DEL SUMAPAZ SAS",
+     "PAGO PROV",
+     6384000,
+     null,
+     205060470
+    ],
+    [
+     "2026-11-10",
+     "GMF 4 X 1000",
+     "PAGO PROV",
+     25536,
+     null,
+     205034934
+    ],
+    [
+     "2026-11-11",
+     "ABONO ACH FRIGORIFICO RIO FRIO DE TABIO SAS",
+     "NIT 900000536",
+     null,
+     9318400,
+     214353334
+    ],
+    [
+     "2026-11-12",
+     "ABONO ACH EXPORTADORA FLORAL FACATATIVA SAS",
+     "NIT 900000874",
+     null,
+     31240000,
+     245593334
+    ],
+    [
+     "2026-11-12",
+     "TRANSF ACH FLETES CHICAMOCHA SAS",
+     "PAGO PROV",
+     3115000,
+     null,
+     242478334
+    ],
+    [
+     "2026-11-12",
+     "GMF 4 X 1000",
+     "PAGO PROV",
+     12460,
+     null,
+     242465874
+    ],
+    [
+     "2026-11-13",
+     "PAGO MASIVO NOMINA - LOTE 2026-21",
+     "NOM 1Q NOV",
+     43480000,
+     null,
+     198985874
+    ],
+    [
+     "2026-11-13",
+     "GMF 4 X 1000",
+     "NOM 1Q NOV",
+     173920,
+     null,
+     198811954
+    ],
+    [
+     "2026-11-13",
+     "TRANSF ACH ADHESIVOS INDUSTRIALES ZIPAQUIRA SAS",
+     "PAGO PROV",
+     4835000,
+     null,
+     193976954
+    ],
+    [
+     "2026-11-13",
+     "GMF 4 X 1000",
+     "PAGO PROV",
+     19340,
+     null,
+     193957614
+    ],
+    [
+     "2026-11-17",
+     "ABONO ACH PANIFICADORA DUITAMA SAS",
+     "NIT 900000127",
+     null,
+     5600000,
+     199557614
+    ],
+    [
+     "2026-11-18",
+     "TRANSF ACH PLASTICOS TECNICOS DEL OPON SAS",
+     "PAGO PROV",
+     8900000,
+     null,
+     190657614
+    ],
+    [
+     "2026-11-18",
+     "GMF 4 X 1000",
+     "PAGO PROV",
+     35600,
+     null,
+     190622014
+    ],
+    [
+     "2026-11-19",
+     "REVERSO TRANSF ACH RECHAZADA - CTA DESTINO NO EXISTE",
+     "PLASTICOS TECNICOS DEL OPON",
+     null,
+     8900000,
+     199522014
+    ],
+    [
+     "2026-11-19",
+     "REVERSO GMF TRANSF RECHAZADA",
+     "PLASTICOS TECNICOS DEL OPON",
+     null,
+     35600,
+     199557614
+    ],
+    [
+     "2026-11-19",
+     "ABONO ACH DISTRIBUIDORA HORTICOLA LA CALERA SAS",
+     "NIT 900000613",
+     null,
+     12775000,
+     212332614
+    ],
+    [
+     "2026-11-19",
+     "TRANSF ACH TINTAS Y BARNICES CARARE SAS",
+     "PAGO PROV",
+     5870000,
+     null,
+     206462614
+    ],
+    [
+     "2026-11-19",
+     "GMF 4 X 1000",
+     "PAGO PROV",
+     23480,
+     null,
+     206439134
+    ],
+    [
+     "2026-11-20",
+     "PAGO PSE DIAN - IMPUESTOS NACIONALES",
+     "PSE 88310457",
+     6742000,
+     null,
+     199697134
+    ],
+    [
+     "2026-11-20",
+     "GMF 4 X 1000",
+     "PSE 88310457",
+     26968,
+     null,
+     199670166
+    ],
+    [
+     "2026-11-23",
+     "ABONO ACH ORIG NIT 900000388",
+     "ACH 0077120",
+     null,
+     14697640,
+     214367806
+    ],
+    [
+     "2026-11-24",
+     "ABONO ACH CONSERVAS TOTA SAS",
+     "NIT 900000319",
+     null,
+     18925000,
+     233292806
+    ],
+    [
+     "2026-11-24",
+     "TRANSF ACH TRANSPORTES CARGA LIVIANA CAQUEZA SAS",
+     "PAGO PROV",
+     2460000,
+     null,
+     230832806
+    ],
+    [
+     "2026-11-24",
+     "GMF 4 X 1000",
+     "PAGO PROV",
+     9840,
+     null,
+     230822966
+    ],
+    [
+     "2026-11-25",
+     "ABONO ACH COMERCIALIZADORA CAFETERA ALTO DE VENTANAS SAS",
+     "NIT 900000705",
+     null,
+     4250000,
+     235072966
+    ],
+    [
+     "2026-11-25",
+     "CHEQUE PAGADO VENTANILLA No. 1209 - OF. SOACHA",
+     "CH 1209",
+     2940000,
+     null,
+     232132966
+    ],
+    [
+     "2026-11-25",
+     "GMF 4 X 1000",
+     "CH 1209",
+     11760,
+     null,
+     232121206
+    ],
+    [
+     "2026-11-26",
+     "ABONO ACH PULPAS Y CONCENTRADOS GUASCA SAS",
+     "NIT 900000281",
+     null,
+     7200000,
+     239321206
+    ],
+    [
+     "2026-11-26",
+     "ABONO ACH PULPAS Y CONCENTRADOS GUASCA SAS",
+     "NIT 900000281",
+     null,
+     4630000,
+     243951206
+    ],
+    [
+     "2026-11-26",
+     "CONSIGNACION EFECTIVO OF. SOACHA",
+     "SIN REFERENCIA",
+     null,
+     3480000,
+     247431206
+    ],
+    [
+     "2026-11-26",
+     "TRANSF ACH PAPELES RECICLADOS DEL MAGDALENA SAS",
+     "PAGO PROV",
+     18950000,
+     null,
+     228481206
+    ],
+    [
+     "2026-11-26",
+     "GMF 4 X 1000",
+     "PAGO PROV",
+     75800,
+     null,
+     228405406
+    ],
+    [
+     "2026-11-27",
+     "ABONO ACH AGROEXPORTADORA LAGUNA DE FUQUENE SAS",
+     "NIT 900000149",
+     null,
+     16402900,
+     244808306
+    ],
+    [
+     "2026-11-30",
+     "DEBITO AUTOMATICO SEGUROS CERRO GUADALUPE SA",
+     "POLIZA PYME 0000-4471",
+     1284500,
+     null,
+     243523806
+    ],
+    [
+     "2026-11-30",
+     "GMF 4 X 1000",
+     "POLIZA PYME 0000-4471",
+     5138,
+     null,
+     243518668
+    ],
+    [
+     "2026-11-30",
+     "PAGO MASIVO NOMINA - LOTE 2026-22",
+     "NOM 2Q NOV",
+     43915000,
+     null,
+     199603668
+    ],
+    [
+     "2026-11-30",
+     "GMF 4 X 1000",
+     "NOM 2Q NOV",
+     175660,
+     null,
+     199428008
+    ],
+    [
+     "2026-11-30",
+     "COMISION TRANSFERENCIAS ACH (8)",
+     "COMISIONES",
+     55200,
+     null,
+     199372808
+    ],
+    [
+     "2026-11-30",
+     "IVA COMISION TRANSFERENCIAS ACH",
+     "COMISIONES",
+     10488,
+     null,
+     199362320
+    ],
+    [
+     "2026-11-30",
+     "COMISION PAGO MASIVO NOMINA (2)",
+     "COMISIONES",
+     124000,
+     null,
+     199238320
+    ],
+    [
+     "2026-11-30",
+     "IVA COMISION PAGO MASIVO NOMINA",
+     "COMISIONES",
+     23560,
+     null,
+     199214760
+    ],
+    [
+     "2026-11-30",
+     "CUOTA DE MANEJO CUENTA CORRIENTE",
+     "COMISIONES",
+     48000,
+     null,
+     199166760
+    ],
+    [
+     "2026-11-30",
+     "IVA CUOTA DE MANEJO",
+     "COMISIONES",
+     9120,
+     null,
+     199157640
+    ],
+    [
+     "2026-11-30",
+     "ABONO INTERESES CUENTA REMUNERADA",
+     "INTERESES NOV",
+     null,
+     412000,
+     199569640
+    ],
+    [
+     "2026-11-30",
+     "RETENCION EN LA FUENTE SOBRE INTERESES",
+     "INTERESES NOV",
+     28840,
+     null,
+     199540800
+    ],
+    [
+     "2026-11-30",
+     "TOTALES DEL PERIODO Y NUEVO SALDO",
+     "",
+     181868090,
+     193946540,
+     199540800
+    ]
+   ]
+  },
+  {
+   "name": "Encabezado",
+   "header": false,
+   "col_widths": [
+    30,
+    60
+   ],
+   "rows": [
+    [
+     "Entidad",
+     "Banco Tunjuelo S.A."
+    ],
+    [
+     "NIT de la entidad",
+     "900.000.904-8"
+    ],
+    [
+     "Titular",
+     "Cartones Quebradablanca S.A.S."
+    ],
+    [
+     "NIT del titular",
+     "900.000.738-1"
+    ],
+    [
+     "Producto",
+     "Cuenta corriente remunerada No. 230-000017-04"
+    ],
+    [
+     "Período",
+     "2026-11-01 a 2026-11-30"
+    ],
+    [
+     "Fecha de generación",
+     "2026-12-01"
+    ],
+    [
+     "Nota",
+     "Valores en pesos colombianos. Extracto generado desde el portal empresarial."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "sheets": [
+  {
+   "name": "Conciliación oct-2026",
+   "number_format": "#,##0",
+   "col_widths": [
+    64,
+    14,
+    16
+   ],
+   "rows": [
+    [
+     "Concepto",
+     "Fecha",
+     "Valor"
+    ],
+    [
+     "Saldo según extracto Banco Tunjuelo S.A. cta. cte. 230-000017-04 al 31-oct-2026",
+     "2026-10-31",
+     187462350
+    ],
+    [
+     "Menos: cheques girados pendientes de cobro",
+     null,
+     null
+    ],
+    [
+     "   Cheque No. 1163 - Fletes Chicamocha S.A.S. (CE-0611)",
+     "2026-05-08",
+     -1870000
+    ],
+    [
+     "   Cheque No. 1187 - Tintas y Barnices Carare S.A.S. (CE-0897)",
+     "2026-10-28",
+     -3250000
+    ],
+    [
+     "Más: consignaciones en tránsito",
+     null,
+     null
+    ],
+    [
+     "   RC-0438 - Lácteos Ubaté Norte S.A.S. (consignación del sábado 31-oct)",
+     "2026-10-31",
+     12400000
+    ],
+    [
+     "Saldo según libros, cuenta 11100501, al 31-oct-2026",
+     "2026-10-31",
+     194742350
+    ],
+    [
+     "Diferencia",
+     null,
+     0
+    ],
+    [
+     "Elaboró: Fabio Andrés Lozano Cuervo (tesorería). Revisó: Claudia Marcela Ospina Ruiz (contadora). Fecha: 2026-11-04.",
+     null,
+     null
+    ]
+   ]
+  }
+ ]
+}

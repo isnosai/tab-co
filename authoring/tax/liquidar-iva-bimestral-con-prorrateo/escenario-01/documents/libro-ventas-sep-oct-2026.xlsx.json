@@ -1,0 +1,402 @@
+{
+ "sheets": [
+  {
+   "name": "Facturación sep-oct 2026",
+   "number_format": "#,##0",
+   "col_widths": [
+    12,
+    10,
+    38,
+    44,
+    18,
+    60,
+    15,
+    14,
+    15
+   ],
+   "rows": [
+    [
+     "Fecha",
+     "Factura",
+     "Inmueble",
+     "Arrendatario",
+     "Identificación",
+     "Concepto",
+     "Base",
+     "IVA",
+     "Total"
+    ],
+    [
+     "2026-09-01",
+     "FE-2611",
+     "Torre Empresarial Navarco - Local 101",
+     "Supermercados Los Almendros del Quindío S.A.S.",
+     "NIT 900.000.317-4",
+     "Canon de arrendamiento septiembre 2026",
+     38500000,
+     7315000,
+     45815000
+    ],
+    [
+     "2026-09-01",
+     "FE-2612",
+     "Torre Empresarial Navarco - Local 102",
+     "Ópticas Mirador Andino S.A.S.",
+     "NIT 900.000.284-1",
+     "Canon de arrendamiento septiembre 2026",
+     6800000,
+     1292000,
+     8092000
+    ],
+    [
+     "2026-09-01",
+     "FE-2613",
+     "Torre Empresarial Navarco - Local 103",
+     "Café Montaña Baja S.A.S.",
+     "NIT 900.000.659-8",
+     "Canon de arrendamiento septiembre 2026",
+     5400000,
+     1026000,
+     6426000
+    ],
+    [
+     "2026-09-01",
+     "FE-2614",
+     "Torre Empresarial Navarco - Local 104",
+     "Ferretería El Roble Cafetero S.A.S.",
+     "NIT 900.000.703-4",
+     "Canon de arrendamiento septiembre 2026",
+     9900000,
+     1881000,
+     11781000
+    ],
+    [
+     "2026-09-01",
+     "FE-2615",
+     "Torre Empresarial Navarco - Oficina 501",
+     "Consultores Barcinal S.A.S.",
+     "NIT 900.000.912-7",
+     "Canon de arrendamiento septiembre 2026",
+     7300000,
+     1387000,
+     8687000
+    ],
+    [
+     "2026-09-01",
+     "FE-2616",
+     "Torre Empresarial Navarco - Oficina 602",
+     "Laboratorio Dental Pijao S.A.S.",
+     "NIT 900.000.835-8",
+     "Canon de arrendamiento septiembre 2026",
+     4600000,
+     874000,
+     5474000
+    ],
+    [
+     "2026-09-01",
+     "FE-2617",
+     "Torre Empresarial Navarco - Oficina 703",
+     "Agencia de Viajes Salento Azul S.A.S.",
+     "NIT 900.000.471-0",
+     "Canon de arrendamiento septiembre 2026",
+     3800000,
+     722000,
+     4522000
+    ],
+    [
+     "2026-09-01",
+     "FE-2618",
+     "Edificio Arrayanes - Apto 201",
+     "Luisa Fernanda Marín Gómez",
+     "C.C. 00.000.418",
+     "Canon de arrendamiento septiembre 2026",
+     2650000,
+     0,
+     2650000
+    ],
+    [
+     "2026-09-01",
+     "FE-2619",
+     "Edificio Arrayanes - Apto 202",
+     "Jorge Iván Castaño Ríos",
+     "C.C. 00.000.527",
+     "Canon de arrendamiento septiembre 2026",
+     2400000,
+     0,
+     2400000
+    ],
+    [
+     "2026-09-01",
+     "FE-2620",
+     "Edificio Arrayanes - Apto 301",
+     "Paula Andrea Restrepo Vélez",
+     "C.C. 00.000.639",
+     "Canon de arrendamiento septiembre 2026",
+     2800000,
+     0,
+     2800000
+    ],
+    [
+     "2026-09-01",
+     "FE-2621",
+     "Edificio Arrayanes - Apto 302",
+     "Hernán Darío Ocampo Giraldo",
+     "C.C. 00.000.744",
+     "Canon de arrendamiento septiembre 2026",
+     2550000,
+     0,
+     2550000
+    ],
+    [
+     "2026-09-01",
+     "FE-2622",
+     "Edificio Arrayanes - Apto 401",
+     "Martha Lucía Henao Salazar",
+     "C.C. 00.000.852",
+     "Canon de arrendamiento septiembre 2026",
+     3100000,
+     0,
+     3100000
+    ],
+    [
+     "2026-09-01",
+     "FE-2623",
+     "Edificio Arrayanes - Apto 402",
+     "Diego Alejandro Arango Loaiza",
+     "C.C. 00.000.963",
+     "Canon de arrendamiento septiembre 2026",
+     2950000,
+     0,
+     2950000
+    ],
+    [
+     "2026-09-01",
+     "FE-2624",
+     "Edificio Arrayanes - Apto 501",
+     "Natalia Ramírez Quintero",
+     "C.C. 00.000.175",
+     "Canon de arrendamiento septiembre 2026",
+     3400000,
+     0,
+     3400000
+    ],
+    [
+     "2026-09-01",
+     "FE-2625",
+     "Edificio Arrayanes - Apto 502",
+     "Camilo Andrés Zuluaga Pérez",
+     "C.C. 00.000.286",
+     "Canon de arrendamiento septiembre 2026",
+     1550000,
+     0,
+     1550000
+    ],
+    [
+     "2026-10-01",
+     "FE-2626",
+     "Torre Empresarial Navarco - Local 101",
+     "Supermercados Los Almendros del Quindío S.A.S.",
+     "NIT 900.000.317-4",
+     "Canon de arrendamiento octubre 2026",
+     38500000,
+     7315000,
+     45815000
+    ],
+    [
+     "2026-10-01",
+     "FE-2627",
+     "Torre Empresarial Navarco - Local 102",
+     "Ópticas Mirador Andino S.A.S.",
+     "NIT 900.000.284-1",
+     "Canon de arrendamiento octubre 2026",
+     6800000,
+     1292000,
+     8092000
+    ],
+    [
+     "2026-10-01",
+     "FE-2628",
+     "Torre Empresarial Navarco - Local 103",
+     "Café Montaña Baja S.A.S.",
+     "NIT 900.000.659-8",
+     "Canon de arrendamiento octubre 2026",
+     5400000,
+     1026000,
+     6426000
+    ],
+    [
+     "2026-10-01",
+     "FE-2629",
+     "Torre Empresarial Navarco - Local 104",
+     "Ferretería El Roble Cafetero S.A.S.",
+     "NIT 900.000.703-4",
+     "Canon de arrendamiento octubre 2026",
+     9900000,
+     1881000,
+     11781000
+    ],
+    [
+     "2026-10-01",
+     "FE-2630",
+     "Torre Empresarial Navarco - Oficina 501",
+     "Consultores Barcinal S.A.S.",
+     "NIT 900.000.912-7",
+     "Canon de arrendamiento octubre 2026",
+     7300000,
+     1387000,
+     8687000
+    ],
+    [
+     "2026-10-01",
+     "FE-2631",
+     "Torre Empresarial Navarco - Oficina 602",
+     "Laboratorio Dental Pijao S.A.S.",
+     "NIT 900.000.835-8",
+     "Canon de arrendamiento octubre 2026",
+     4600000,
+     874000,
+     5474000
+    ],
+    [
+     "2026-10-01",
+     "FE-2632",
+     "Torre Empresarial Navarco - Oficina 703",
+     "Agencia de Viajes Salento Azul S.A.S.",
+     "NIT 900.000.471-0",
+     "Canon de arrendamiento octubre 2026",
+     3800000,
+     722000,
+     4522000
+    ],
+    [
+     "2026-10-01",
+     "FE-2633",
+     "Edificio Arrayanes - Apto 201",
+     "Luisa Fernanda Marín Gómez",
+     "C.C. 00.000.418",
+     "Canon de arrendamiento octubre 2026",
+     2650000,
+     0,
+     2650000
+    ],
+    [
+     "2026-10-01",
+     "FE-2634",
+     "Edificio Arrayanes - Apto 202",
+     "Jorge Iván Castaño Ríos",
+     "C.C. 00.000.527",
+     "Canon de arrendamiento octubre 2026",
+     2400000,
+     0,
+     2400000
+    ],
+    [
+     "2026-10-01",
+     "FE-2635",
+     "Edificio Arrayanes - Apto 301",
+     "Paula Andrea Restrepo Vélez",
+     "C.C. 00.000.639",
+     "Canon de arrendamiento octubre 2026",
+     2800000,
+     0,
+     2800000
+    ],
+    [
+     "2026-10-01",
+     "FE-2636",
+     "Edificio Arrayanes - Apto 302",
+     "Hernán Darío Ocampo Giraldo",
+     "C.C. 00.000.744",
+     "Canon de arrendamiento octubre 2026",
+     2550000,
+     0,
+     2550000
+    ],
+    [
+     "2026-10-01",
+     "FE-2637",
+     "Edificio Arrayanes - Apto 401",
+     "Martha Lucía Henao Salazar",
+     "C.C. 00.000.852",
+     "Canon de arrendamiento octubre 2026",
+     3100000,
+     0,
+     3100000
+    ],
+    [
+     "2026-10-01",
+     "FE-2638",
+     "Edificio Arrayanes - Apto 402",
+     "Diego Alejandro Arango Loaiza",
+     "C.C. 00.000.963",
+     "Canon de arrendamiento octubre 2026",
+     2950000,
+     0,
+     2950000
+    ],
+    [
+     "2026-10-01",
+     "FE-2639",
+     "Edificio Arrayanes - Apto 501",
+     "Natalia Ramírez Quintero",
+     "C.C. 00.000.175",
+     "Canon de arrendamiento octubre 2026",
+     3400000,
+     0,
+     3400000
+    ],
+    [
+     "2026-10-01",
+     "FE-2640",
+     "Edificio Arrayanes - Apto 502",
+     "Camilo Andrés Zuluaga Pérez",
+     "C.C. 00.000.286",
+     "Canon de arrendamiento octubre 2026",
+     1550000,
+     0,
+     1550000
+    ],
+    [
+     "2026-10-07",
+     "NC-0118",
+     "Torre Empresarial Navarco - Local 108",
+     "Variedades La Floresta S.A.S.",
+     "NIT 900.000.388-7",
+     "Anula la factura FE-2598 del 2026-08-03 (canon de agosto expedido por error: el arrendatario entregó el local el 31-jul-2026)",
+     -9200000,
+     -1748000,
+     -10948000
+    ],
+    [
+     "",
+     "",
+     "",
+     "Totales del bimestre",
+     "",
+     "",
+     186200000,
+     27246000,
+     213446000
+    ]
+   ]
+  },
+  {
+   "name": "Notas",
+   "header": false,
+   "col_widths": [
+    110
+   ],
+   "rows": [
+    [
+     "Inversiones Inmobiliarias Navarco S.A.S. - NIT 900.000.526-7. Facturación electrónica del bimestre septiembre-octubre de 2026, generada del módulo de arrendamientos el 2026-11-03."
+    ],
+    [
+     "Las notas crédito se presentan con signo negativo."
+    ],
+    [
+     "La compañía no tuvo otros ingresos en el bimestre (su cuenta corriente no es remunerada)."
+    ]
+   ]
+  }
+ ]
+}
