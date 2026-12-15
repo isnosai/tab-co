@@ -1,0 +1,227 @@
+/* isnos ai · componentes compartidos · v2 · noviembre de 2026
+   Va después de isnos-ai_tokens.css. Lo usan todas las páginas del sitio y el manual (marca/index.html).
+   Regla de la casa: los componentes leen los roles (--color-*), nunca la paleta directa.
+   Dentro de .oscuro los roles cambian solos, así que cada componente sirve en claro y en oscuro. */
+
+/* 1. Base ------------------------------------------------------------------------------------ */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: var(--cab, 64px); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--color-fondo); color: var(--color-texto);
+  font: var(--peso-texto) var(--texto-base)/var(--interlineado) var(--font-texto);
+  font-kerning: normal; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+img, svg, video { display: block; max-width: 100%; }
+img { height: auto; }
+p { margin: 0; max-width: var(--medida); text-wrap: pretty; }
+strong, b { font-weight: var(--peso-fuerte); }
+::selection { background: var(--isnos-petroleo); color: var(--isnos-niebla); }
+.oscuro ::selection, .cabecera ::selection, .pie ::selection { background: var(--isnos-niebla); color: var(--isnos-petroleo); }
+
+/* Idioma: cada texto existe en .es y .en; el <html data-lang> decide cuál se ve */
+html[data-lang=es] .en, html[data-lang=en] .es { display: none !important; }
+
+/* Foco visible, siempre de 2 px */
+:focus-visible { outline: 2px solid var(--isnos-petroleo); outline-offset: 3px; border-radius: var(--radio-xs); }
+.oscuro :focus-visible, .cabecera :focus-visible, .pie :focus-visible { outline-color: var(--isnos-niebla); }
+
+.saltar { position: absolute; left: -9999px; top: 8px; z-index: 20; padding: 10px 16px; border-radius: var(--radio-sm); background: var(--isnos-niebla); color: var(--isnos-petroleo); font-weight: var(--peso-fuerte); text-decoration: none; }
+.saltar:focus { left: 8px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0; }
+
+/* 2. Superficies ------------------------------------------------------------------------------ */
+/* Claro (niebla) es el fondo por defecto. Oscuro (petróleo) es donde vive el lima.
+   Ritmo: un oscuro por cada dos claros, como máximo dos claros seguidos y nunca dos oscuros seguidos (salvo contacto y pie). */
+.oscuro {
+  --color-titular: var(--isnos-niebla);
+  --color-texto: var(--isnos-petroleo-suave);
+  --color-texto-suave: var(--isnos-petroleo-suave);
+  --color-linea: var(--isnos-linea-oscuro);
+  --color-linea-fuerte: var(--isnos-linea-oscuro-fuerte);
+  --color-enlace: var(--isnos-niebla);
+  background-color: var(--isnos-petroleo); color: var(--color-texto);
+}
+/* El patrón de facetas solo en la apertura y el pie: nunca detrás de texto largo */
+.facetas { background: var(--isnos-petroleo) url(isnos-ai_patron_facetas.svg) repeat center top; }
+.papel { background: var(--color-papel); }
+/* El papel siempre es claro: dentro de .oscuro, lo que va sobre papel vuelve a los roles claros */
+.papel, .marco {
+  --color-titular: var(--isnos-petroleo); --color-texto: var(--isnos-tinta); --color-texto-suave: var(--isnos-petroleo-medio);
+  --color-linea: var(--isnos-linea-claro); --color-linea-fuerte: var(--isnos-petroleo); --color-enlace: var(--isnos-petroleo);
+  color: var(--color-texto);
+}
+
+/* 3. Retícula y secciones --------------------------------------------------------------------- */
+.envoltura { max-width: calc(var(--ancho) + 2 * var(--margen)); margin: 0 auto; padding: 0 var(--margen); }
+.seccion { padding: var(--espacio-seccion) 0; }
+.reticula { display: grid; grid-template-columns: repeat(var(--columnas), minmax(0, 1fr)); column-gap: var(--medianil); }
+
+/* Cabeza de sección: rótulo con filete, titular y entradilla.
+   En pantallas anchas el titular ocupa 8 columnas y la entradilla las 4 de la derecha, alineada abajo. */
+.cabeza { display: grid; gap: 0; margin-bottom: var(--espacio-bloque); }
+.cabeza .entrada { margin-top: var(--espacio-8); }
+@media (min-width: 1080px) {
+  .cabeza { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--medianil); align-items: end; }
+  .cabeza > .rotulo { grid-column: 1 / -1; }
+  .cabeza > h1, .cabeza > h2 { grid-column: 1 / span 8; }
+  .cabeza > .entrada { grid-column: 9 / -1; margin-top: 0; padding-bottom: .35em; }
+  .cabeza.apilada > h2, .cabeza.apilada > .entrada { grid-column: 1 / span 8; }
+  .cabeza.apilada > .entrada { margin-top: var(--espacio-8); padding-bottom: 0; }
+}
+
+/* 4. Tipografía ------------------------------------------------------------------------------- */
+/* La voz: Newsreader. Titulares y citas, nunca texto de lectura corrida. */
+h1, h2, .display-1, .display-2, .display-3, .display-4 {
+  margin: 0; font-family: var(--font-titular); font-weight: var(--peso-titular);
+  color: var(--color-titular); letter-spacing: var(--tracking-display); text-wrap: balance;
+  font-variant-ligatures: common-ligatures; hanging-punctuation: first;
+}
+h1, .display-1 { font-size: var(--display-1); line-height: 1; letter-spacing: -.025em; }
+h2, .display-2 { font-size: var(--display-2); line-height: var(--interlineado-titular); max-width: 18ch; }
+.display-3 { font-size: var(--display-3); line-height: 1.12; letter-spacing: -.015em; }
+.display-4 { font-size: var(--display-4); line-height: 1.2; letter-spacing: -.01em; }
+/* El doble: cursiva. Sobre petróleo, además, en lima. Una vez por titular como máximo. */
+h1 em, h2 em, .display-1 em, .display-2 em, .display-3 em, .display-4 em { font-style: italic; }
+.oscuro h1 em, .oscuro h2 em, .oscuro .display-1 em, .oscuro .display-2 em, .oscuro .display-3 em { color: var(--color-acento-sobre-oscuro); }
+/* Mantiene una frase entera en la misma línea cuando cabe: "La IA prepara. | La persona decide." */
+.frase { display: inline-block; }
+
+/* La explicación: Figtree. */
+h3 { margin: 0; font-family: var(--font-texto); font-size: var(--texto-titulo); font-weight: var(--peso-fuerte); line-height: 1.3; letter-spacing: var(--tracking-titulo); color: var(--color-titular); }
+.entrada { font-size: var(--texto-entrada); line-height: var(--interlineado-entrada); color: var(--color-texto-suave); max-width: 38ch; }
+.pequeno { font-size: var(--texto-sm); line-height: 1.5; }
+.nota { font-size: var(--texto-xs); line-height: 1.45; color: var(--color-texto-suave); }
+.texto > * + * { margin-top: 1em; }
+.texto strong { color: var(--color-titular); }
+
+/* La medida: JetBrains Mono. Cifras, unidades, metadatos y códigos cortos. Nunca frases ni rótulos en mayúscula. */
+.cifra { font-family: var(--font-datos); font-weight: 400; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+h1 .cifra, h2 .cifra, .display-3 .cifra, .display-4 .cifra { font-weight: 400; letter-spacing: -.04em; font-size: .92em; }
+.meta { font: 400 var(--texto-xs)/1.4 var(--font-datos); color: var(--color-texto-suave); font-variant-numeric: tabular-nums; }
+/* JetBrains Mono trae ligaduras de programación ("--" o "->" se vuelven un solo signo): fuera en todo el sitio */
+.cifra, .meta, .idioma, code, pre, kbd, samp { font-variant-ligatures: none; font-feature-settings: "calt" 0, "liga" 0; }
+
+/* Rótulo de sección: filete de 1 px, número en mono, nombre en Figtree. Sustituye a la etiqueta en mayúsculas de la v1. */
+.rotulo {
+  display: flex; align-items: baseline; gap: var(--espacio-3); margin: 0 0 clamp(32px, 4vw, 56px);
+  padding-top: var(--espacio-4); border-top: var(--filete) solid var(--color-linea-fuerte);
+  font: var(--peso-medio) var(--texto-sm)/1.3 var(--font-texto); color: var(--color-titular); max-width: none;
+}
+.rotulo .cifra { min-width: 2.6ch; font-size: var(--texto-xs); font-weight: 400; color: var(--color-texto-suave); }
+/* Variante sin filete, para la apertura */
+.rotulo.suelto { border-top: 0; padding-top: 0; }
+
+/* Enlaces de texto */
+a { color: var(--color-enlace); text-decoration-thickness: 1px; text-underline-offset: .22em; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); transition: text-decoration-color var(--duracion-ui) var(--curva); }
+a:hover { text-decoration-color: currentColor; }
+
+/* 5. Íconos ----------------------------------------------------------------------------------- */
+/* Flecha propia en SVG: ninguna de las tres fuentes trae "→", y la del sistema cambia de un equipo a otro.
+   <svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9.5 4l4 4-4 4"/></svg> */
+.flecha, .icono { width: 1em; height: 1em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.flecha { transition: transform var(--duracion-ui) var(--curva); }
+
+/* 6. Botones y acciones ----------------------------------------------------------------------- */
+.boton {
+  --b-fondo: var(--isnos-petroleo); --b-texto: var(--isnos-niebla); --b-hover: var(--isnos-petroleo-hover);
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 0 22px; border: 0; border-radius: var(--radio-sm);
+  background: var(--b-fondo); color: var(--b-texto);
+  font: var(--peso-fuerte) 1rem/1.2 var(--font-texto); text-decoration: none; white-space: nowrap; cursor: pointer;
+  transition: background-color var(--duracion-ui) var(--curva), box-shadow var(--duracion-ui) var(--curva);
+}
+.boton:hover { background: var(--b-hover); }
+.boton:active { transform: translateY(1px); }
+/* Mientras se descarga la agenda de Calendly (ver el script de la portada) */
+.boton[aria-busy] { cursor: progress; }
+/* La X de la ventana de Calendly queda sobre su fondo oscuro, fuera de .oscuro */
+.calendly-popup-close:focus-visible { outline-color: var(--isnos-niebla); }
+.boton:hover .flecha, .boton-texto:hover .flecha { transform: translateX(3px); }
+.oscuro .boton, .cabecera .boton { --b-fondo: var(--isnos-niebla); --b-texto: var(--isnos-petroleo); --b-hover: var(--isnos-blanco); }
+/* Secundario: solo filete */
+.boton.boton-borde { --b-fondo: transparent; --b-hover: transparent; --b-texto: var(--color-titular); box-shadow: inset 0 0 0 1px var(--color-linea-fuerte); }
+.boton.boton-borde:hover { box-shadow: inset 0 0 0 1px var(--color-titular); }
+.oscuro .boton.boton-borde { --b-fondo: transparent; --b-hover: transparent; --b-texto: var(--isnos-niebla); }
+/* En la barra, el principal cede y va con borde mientras otro principal está a la vista (portada y portafolio) */
+.cabecera .boton.boton-borde { --b-texto: var(--isnos-niebla); box-shadow: inset 0 0 0 1px var(--isnos-linea-oscuro-fuerte); }
+.cabecera .boton.boton-borde:hover { box-shadow: inset 0 0 0 1px var(--isnos-niebla); }
+/* Terciario: texto con flecha */
+.boton-texto { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; color: var(--color-titular); font-weight: var(--peso-fuerte); text-decoration: underline; text-decoration-color: transparent; }
+.boton-texto:hover { text-decoration-color: currentColor; }
+.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: var(--espacio-3) var(--espacio-8); margin-top: var(--espacio-10); }
+
+/* 7. Listas con filetes ----------------------------------------------------------------------- */
+.filetes { list-style: none; margin: 0; padding: 0; border-top: var(--filete) solid var(--color-linea); }
+.filetes > li { border-bottom: var(--filete) solid var(--color-linea); }
+
+/* 8. Rótulo de ejemplo ilustrativo (obligatorio en toda cifra que no sea una medición) */
+.ilustrativo { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 5px 10px; border: var(--filete) solid var(--color-linea-fuerte); border-radius: var(--radio-xs); font: var(--peso-medio) var(--texto-xs)/1.3 var(--font-texto); color: var(--color-texto-suave); max-width: none; }
+.ilustrativo::before { content: ""; width: 6px; height: 6px; border-radius: 50%; border: 1px solid currentColor; flex: none; }
+
+/* 9. Marco para capturas reales (la única imagen permitida: trabajo, pantallas, documentos) */
+.marco { margin: 0; border-radius: var(--radio-md); overflow: hidden; background: var(--color-papel); border: var(--filete) solid var(--isnos-linea-claro); box-shadow: var(--sombra-papel); }
+.oscuro .marco { border-color: rgba(188, 208, 212, .3); box-shadow: 0 24px 48px -28px rgba(0, 0, 0, .55); }
+.marco > img { width: 100%; }
+
+/* 10. Encabezado ------------------------------------------------------------------------------ */
+:root { --barra: 64px; --cab: var(--barra); }
+.cabecera { position: sticky; top: 0; z-index: 10; background: var(--isnos-petroleo); border-bottom: var(--filete) solid var(--isnos-linea-oscuro); color: var(--isnos-niebla); }
+.cabecera > .envoltura { display: flex; align-items: center; justify-content: space-between; gap: var(--espacio-4); height: var(--barra); }
+/* Wordmark "isnos" (sin "ai" desde el 23 nov 2026): nunca menos de 27 px de alto, que a esa altura son 86 px de ancho */
+.cabecera .marca { display: block; flex: none; }
+.cabecera .marca img { height: 27px; width: auto; }
+@media (min-width: 560px) { .cabecera .marca img { height: 30px; } }
+.cabecera .principal { display: flex; align-items: center; gap: 10px; font-size: var(--texto-sm); }
+@media (min-width: 560px) { .cabecera .principal { gap: 24px; } }
+.cabecera .principal a.enlace { display: none; padding: 6px 0; border-bottom: 2px solid transparent; color: var(--isnos-petroleo-suave); font-weight: var(--peso-medio); text-decoration: none; white-space: nowrap; transition: color var(--duracion-ui), border-color var(--duracion-ui); }
+@media (min-width: 1180px) { .cabecera .principal a.enlace { display: inline-block; } }
+.cabecera .principal a.enlace:hover { color: var(--isnos-niebla); }
+.cabecera .principal a.enlace.activo, .cabecera .principal a.enlace[aria-current=page] { color: var(--isnos-niebla); border-bottom-color: var(--isnos-niebla); }
+.cabecera .boton { min-height: 40px; padding: 0 16px; font-size: var(--texto-sm); }
+@media (min-width: 1240px) { .cabecera .principal { gap: 20px; } }
+/* Selector de idioma: códigos cortos en mono */
+.idioma { display: none; padding: 2px; border: var(--filete) solid var(--isnos-linea-oscuro); border-radius: var(--radio-sm); font: var(--peso-medio) .75rem/1 var(--font-datos); }
+.js .idioma { display: inline-flex; }
+.idioma button { min-width: 36px; min-height: 32px; padding: 0 8px; border: 0; border-radius: var(--radio-xs); background: none; color: var(--isnos-petroleo-suave); font: inherit; letter-spacing: .04em; cursor: pointer; }
+.idioma button:hover { color: var(--isnos-niebla); }
+html[data-lang=es] .idioma [data-set=es], html[data-lang=en] .idioma [data-set=en] { background: var(--isnos-niebla); color: var(--isnos-petroleo); }
+/* Menú (desde el 2 dic 2026): una sola barra, sin fila de secciones. Va al final de .principal, que lleva la clase .con-menu.
+   Bajo 1180 px los enlaces van en un <details>, que funciona sin JS; bajo 760 px el botón de la agenda también va en el panel. */
+@media (max-width: 759px) { .cabecera .con-menu > .boton { display: none; } }
+.menu { position: static; }
+@media (min-width: 1180px) { .menu { display: none; } }
+.menu summary { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: var(--radio-sm); box-shadow: inset 0 0 0 1px var(--isnos-linea-oscuro-fuerte); color: var(--isnos-niebla); font: var(--peso-medio) var(--texto-sm)/1 var(--font-texto); cursor: pointer; list-style: none; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; transition: transform var(--duracion-ui) var(--curva); }
+.menu[open] summary svg { transform: rotate(45deg); }
+.menu-panel { position: absolute; left: 0; right: 0; top: 100%; max-height: calc(100vh - var(--barra)); overflow-y: auto; padding: var(--espacio-4) var(--margen) var(--espacio-8); background: var(--isnos-petroleo); border-bottom: var(--filete) solid var(--isnos-linea-oscuro); }
+.menu-panel a:not(.boton) { display: flex; align-items: center; min-height: 52px; border-bottom: var(--filete) solid var(--isnos-linea-oscuro); color: var(--isnos-niebla); font: 400 var(--display-4)/1.2 var(--font-titular); text-decoration: none; }
+.menu-panel .boton { margin-top: var(--espacio-6); width: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes menu-aparecer { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  .menu[open] .menu-panel { animation: menu-aparecer var(--duracion-entrada) var(--curva) both; }
+}
+
+/* 11. Pie ------------------------------------------------------------------------------------- */
+.pie { padding: clamp(72px, 10vw, 136px) 0 40px; border-top: var(--filete) solid var(--isnos-linea-oscuro); color: var(--isnos-petroleo-suave); font-size: var(--texto-sm); }
+/* Sin "ai" el wordmark mide el 71 % del ancho anterior: el ancho baja en la misma proporción para que las letras conserven su tamaño */
+.pie-marca { display: block; width: clamp(171px, 34.2vw, 441px); height: auto; margin: 0 auto; }
+/* El lema de la marca, debajo del wordmark, en todas las páginas. Es una firma: Newsreader de fila, centrado, y no compite con el titular de la página. */
+.pie-lema { margin: var(--espacio-6) auto clamp(64px, 8vw, 112px); text-align: center; font: 400 var(--display-4)/1.2 var(--font-titular); letter-spacing: -.01em; color: var(--isnos-niebla); }
+.pie-datos { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--espacio-4) var(--espacio-10); padding-top: var(--espacio-6); border-top: var(--filete) solid var(--isnos-linea-oscuro); }
+.pie a { display: inline-flex; align-items: center; min-height: 32px; color: var(--isnos-petroleo-suave); }
+.pie a:hover { color: var(--isnos-niebla); }
+
+/* 12. Copiar al portapapeles */
+.copiar { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border: var(--filete) solid var(--color-linea-fuerte); border-radius: var(--radio-sm); background: none; color: var(--color-texto-suave); font: var(--peso-medio) var(--texto-xs)/1 var(--font-texto); cursor: pointer; transition: color var(--duracion-ui), border-color var(--duracion-ui); }
+.copiar:hover { color: var(--color-titular); border-color: var(--color-titular); }
+.copiar .listo { display: none; }
+.copiar.hecho .listo { display: inline-flex; align-items: center; gap: 6px; } .copiar.hecho .normal { display: none; }
+.copiar.hecho { color: var(--color-titular); border-color: var(--color-titular); }
+
+/* 13. Movimiento reducido: todo queda quieto */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+}
