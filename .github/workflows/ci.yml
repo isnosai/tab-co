@@ -26,6 +26,14 @@ jobs:
       - name: Tests
         run: uv run pytest -q
 
+  site:
+    # The landing page's generated blocks and typed copy match the data (stdlib only; also run by pytest).
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Site copy and charts match the pilot data
+        run: python3 site/charts.py --check
+
   lab-core-compat:
     # The compatibility contract: Harvey's own lab-core accepts every task.
     runs-on: ubuntu-24.04
